@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# .github
-"Readme for artificialpaper"
-=======
 # Artificial Paper
 
 Open-source, low-latency Voice AI and Agentic Inference Ecosystem designed for sub-second conversational AI applications.
@@ -22,4 +18,3 @@ Open-source, low-latency Voice AI and Agentic Inference Ecosystem designed for s
 | [paper-cli](https://github.com/artificialpaper/paper-cli) | Developer Command Line Interface | TypeScript, Node.js |
 | [paper-infra](https://github.com/artificialpaper/paper-infra) | Docker Compose Stacks, Kubernetes Helm Charts, Nginx, and Monitoring | Docker, Kubernetes, Prometheus |
 | [paper-docs](https://github.com/artificialpaper/paper-docs) | Official Documentation Portal and Architectural Specifications | Markdown, MkDocs |
->>>>>>> 2aa159e (Initialize organization profile README and 16:9 banner asset)
